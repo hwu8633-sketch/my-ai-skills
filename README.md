@@ -1,16 +1,16 @@
 # My AI Skills
 
-个人 AI Skills 收藏、整理、备份、测试与分享资源库。
-
-本项目用于系统化收集优秀的开源 AI Skills，并按照实际应用场景分类管理，方便在 Codex、Claude Code 等 AI 工具中使用。
+个人 AI Skills 资产管理库，用于收集、创建、整理和维护适用于 Codex、Claude Code 等 AI 工具的 Skills。
 
 ## 项目目标
 
-- 收藏实用、优质的开源 Skills。
-- 建立清晰的分类和索引体系。
-- 保留原始来源、作者及许可证信息。
-- 根据实际需求修改和优化 Skills。
-- 积累个人 AI 工作流和效率工具库。
+建立一个长期维护的个人 AI Skills 资源库，实现：
+
+- 自己创建的 Skills 统一管理
+- 优秀开源 Skills 收录与归档
+- 不同 AI 工具之间的 Skills 复用
+- Skill 来源、版权和版本可追溯
+- 持续积累个人 AI 工作流与专业能力
 
 ## 目录结构
 
@@ -20,50 +20,61 @@ my-ai-skills/
 ├── SKILLS-INDEX.md
 ├── SOURCES.md
 ├── skills/
-│   ├── content-creation/
-│   ├── research/
-│   ├── video-production/
-│   ├── writing/
-│   ├── automation/
-│   └── productivity/
-├── backups/
-└── templates/
-    └── skill-template/
-        └── SKILL.md
+│   ├── original/             # 自己创建的 Skills
+│   │   ├── content-creation/
+│   │   ├── research/
+│   │   ├── video-production/
+│   │   ├── writing/
+│   │   ├── automation/
+│   │   └── productivity/
+│   └── collected/            # 外部收录的 Skills
+│       ├── content-creation/
+│       ├── research/
+│       ├── video-production/
+│       ├── writing/
+│       ├── automation/
+│       └── productivity/
+├── templates/                # Skill 模板
+└── backups/                  # 备份说明与归档
 ```
 
-## 分类导航
+## 来源类型
 
-| 分类 | 主要用途 |
+| 类型 | 说明 |
 |---|---|
-| content-creation | 内容创作、选题、文案、营销策划 |
-| research | 信息搜索、竞品分析、行业研究 |
-| video-production | 视频脚本、分镜、剪辑指导 |
-| writing | 写作、润色、改写、翻译 |
-| automation | 自动化工作流、批量处理 |
-| productivity | 办公效率、任务管理、知识整理 |
+| Original | 自己独立创建 |
+| Collected | 外部收录，保留原始来源 |
+| Modified | 基于外部 Skill 修改或二次开发 |
 
-## 使用说明
+## 功能分类
 
-1. 根据分类查找需要的 Skill。
-2. 阅读对应 Skill 的 `SKILL.md`。
-3. 查看 Skill 的使用要求和适用工具。
-4. 按照 Codex 或 Claude Code 的规则安装。
-5. 测试通过后，再纳入日常工作流程。
+1. Content Creation：内容创作
+2. Research：信息研究
+3. Video Production：视频制作
+4. Writing：写作处理
+5. Automation：自动化
+6. Productivity：效率工具
 
-## 来源与版权
+## 管理规范
 
-本仓库收录的第三方 Skills 可能遵循不同的开源许可证。
+1. 每个 Skill 只保存一份。
+2. 按来源类型和主要功能分类存放。
+3. 新增 Skill 时更新 `SKILLS-INDEX.md`。
+4. 外部收录必须更新 `SOURCES.md`。
+5. 尊重原作者版权和 License。
+6. 修改外部 Skill 时保留来源和修改记录。
+7. 定期检查 Skill 的有效性和兼容性。
 
-使用或二次发布前，请检查原始仓库的 LICENSE 文件，并遵守作者的署名、版权声明及其他许可要求。
+## 使用方式
 
-来源信息统一记录在 [SOURCES.md](SOURCES.md)。
+- Codex：将需要的 Skill 安装到 Codex 支持的 Skills 目录。
+- Claude Code：按照 Claude Code 支持的 Skills 目录结构安装。
+- 具体安装路径和格式以对应工具的官方文档为准。
 
-## 索引
+## License
 
-- [Skills 总索引](SKILLS-INDEX.md)
-- [来源追踪表](SOURCES.md)
+本仓库中的自创内容与外部收录内容分别遵循各自适用的许可证。外部内容的版权归原作者所有，具体许可请查看对应来源。
 
 ---
 
-**持续整理、持续测试、持续积累。**
+**Maintainer:** hwu8633-sketch
