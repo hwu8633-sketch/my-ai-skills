@@ -1,36 +1,58 @@
-# My AI Skills 索引库
+# Skills Index
 
-个人 AI Skills 收藏、整理、备份与管理目录。
+本文件用于统一管理个人 AI Skills 资产，记录来源、分类、适用工具和维护状态。
 
-## 分类导航
+## 来源类型
 
-| 分类 | 目录 | 主要用途 |
+| 类型 | 说明 |
+|---|---|
+| Original | 自己独立创建的 Skill |
+| Collected | 从外部收录的 Skill，保留原作者及来源信息 |
+| Modified | 基于外部 Skill 修改或二次开发的版本 |
+
+## 功能分类
+
+| 分类 | 目录 | 说明 |
 |---|---|---|
-| 内容创作 | [content-creation](skills/content-creation/) | 选题、热点、文案、营销策划 |
-| 信息研究 | [research](skills/research/) | 搜索、调研、竞品分析、资料整理 |
-| 视频制作 | [video-production](skills/video-production/) | 脚本、分镜、剪辑、视频拆解 |
-| 写作处理 | [writing](skills/writing/) | 改写、润色、校对、翻译 |
-| 自动化 | [automation](skills/automation/) | 批量处理、工作流、自动执行 |
-| 效率工具 | [productivity](skills/productivity/) | 办公、任务管理、知识整理 |
+| 内容创作 | content-creation | 选题、策划、内容运营 |
+| 信息研究 | research | 热点、行业、竞品研究 |
+| 视频制作 | video-production | 分镜、拍摄、剪辑 |
+| 写作处理 | writing | 文案、文章、润色 |
+| 自动化 | automation | 自动化流程、数据处理 |
+| 效率工具 | productivity | 知识管理、办公提效 |
 
-## Skill 收录清单
+## Skills 登记表
 
-| Skill 名称 | 分类 | 主要功能 | 来源链接 | 适用工具 | 状态 |
+| Skill 名称 | 来源类型 | 功能分类 | 适用工具 | 状态 | 备注 |
 |---|---|---|---|---|---|
-| 待添加 | - | - | - | - | 待整理 |
+| 待添加 | Original / Collected / Modified | 待填写 | Codex / Claude Code | 待测试 | |
 
-## 收录原则
+## 登记规则
 
-1. 优先收录实用、稳定、有明确用途的 Skills。
-2. 记录原作者和原始仓库地址。
-3. 修改前保留原始版本备份。
-4. 尊重原作者的开源协议和版权要求。
-5. 记录适用工具，例如 Codex、Claude Code。
-6. 定期检查失效链接和过时内容。
+1. 每个 Skill 只保存一份。
+2. 自己创建的 Skill 放入 `skills/original/`。
+3. 外部收录的 Skill 放入 `skills/collected/`。
+4. 二次修改的 Skill 放入 `skills/original/`，同时记录原始来源和修改情况。
+5. 每新增一个 Skill，都要登记到本索引。
+6. 外部收录时必须记录原作者、原始仓库链接、许可证和收录日期。
+7. 状态统一使用：待测试、测试中、使用中、已停用。
 
-## 状态说明
+## 推荐目录结构
 
-- 待整理：已发现，尚未测试。
-- 已测试：已经完成基本测试。
-- 使用中：正在实际工作中使用。
-- 已归档：不再使用，但保留备份。
+```text
+skills/
+├── original/
+│   ├── content-creation/
+│   ├── research/
+│   ├── video-production/
+│   ├── writing/
+│   ├── automation/
+│   └── productivity/
+└── collected/
+    ├── content-creation/
+    ├── research/
+    ├── video-production/
+    ├── writing/
+    ├── automation/
+    └── productivity/
+```
