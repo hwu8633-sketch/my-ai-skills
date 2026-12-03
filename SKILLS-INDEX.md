@@ -25,7 +25,7 @@
 
 | Skill 名称 | 来源类型 | 功能分类 | 适用工具 | 状态 | 备注 |
 |---|---|---|---|---|---|
-| 待添加 | Original / Collected / Modified | 待填写 | Codex / Claude Code | 待测试 | |
+| Creator Buddy | Collected | 内容创作（含研究、视频制作） | Codex / Claude Code / Agent Skills 兼容工具 | 待测试 | 完整收录公众号、小红书、视频制作相关目录；保留上游结构及脚本权限 |
 
 ## 登记规则
 
