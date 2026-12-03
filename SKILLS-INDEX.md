@@ -26,6 +26,7 @@
 | Skill 名称 | 来源类型 | 功能分类 | 适用工具 | 状态 | 备注 |
 |---|---|---|---|---|---|
 | Creator Buddy | Collected | 内容创作（含研究、视频制作） | Codex / Claude Code / Agent Skills 兼容工具 | 待测试 | 完整收录公众号、小红书、视频制作相关目录；保留上游结构及脚本权限 |
+| Personal IP Visual Designer | Original（基于第三方资料独立重构） | 内容创作 | Codex / Claude Code / Agent Skills 兼容工具 | 待测试 | 不露脸个人品牌定位、角色/IP视觉规范、品牌系统、社媒封面及动效规划 |
 
 ## 登记规则
 
