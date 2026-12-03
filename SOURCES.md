@@ -15,6 +15,7 @@
 | Skill 名称 | 原作者 | 原始仓库链接 | 参考/Fork 仓库 | License | 收录日期 | 修改情况 |
 |---|---|---|---|---|---|---|
 | Creator Buddy | SpaceZephyr | https://github.com/SpaceZephyr/creator-buddy | https://github.com/hwu8633-sketch/my-ai | 上游 README 声明 MIT；仓库未发现独立 LICENSE 文件，许可文本未单独核验 | 2026-12-03 | 完整收录 138 个文件；保留目录结构及 13 个可执行文件权限，未修改上游文件内容 |
+| Personal IP Visual Designer | 未知（用户提供的第三方 PDF） | 用户提供文件：【1114】不露脸如何设计个人IP｜配套提示词.pdf | 本仓库 skills/original/content-creation/personal-ip-visual-design/ | 第三方资料授权及原始许可未知；本仓库仅记录其为参考来源，不声明拥有原资料版权 | 2026-12-03 | 重新组织为独立工作流、原创说明和参考手册；未逐字复制原文；仅吸收通用设计方法，来源授权未核实 |
 
 ## 3. 修改记录
 
