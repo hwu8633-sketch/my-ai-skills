@@ -1,42 +1,43 @@
 # Personal IP Visual Designer
 
-A reusable Agent Skill for developing a coherent visual identity for faceless creators and personal brands.
+面向不露脸创作者的个人 IP 视觉设计 Skill。将人物照片转化为具有辨识度的角色，并围绕已确认的 IP 建立一致的品牌视觉资产。
 
-## What it does
+## 能做什么
 
-- Turns creator positioning and reference material into visual directions.
-- Builds a reusable character/mascot or non-character identity system.
-- Defines palette, typography, marks, and consistency rules.
-- Plans channel-specific social covers and content templates.
-- Produces repeatable image prompts and quality checks.
-- Supports optional motion-asset planning.
+- 真人照片分析与 3–5 个核心辨识特征提取
+- 六款结构差异明确的完整 Q 版角色方案
+- IP 角色规范、三视图、表情设定与画风/材质延展
+- 标准配色、独立 LOGO 与 LOGO 背景
+- 六种方向各异的自媒体封面
+- 角色一致性 GIF 动图规划与制作
 
-## Use it for
+## 三个执行模块
 
-- "Help me create a faceless personal brand visual identity."
-- "Turn this mascot into a consistent IP system."
-- "Create a Xiaohongshu cover system using this brand character."
-- "Audit these visual assets for consistency."
-- "Write image-generation prompts for my brand kit."
+1. **Portrait to IP**：从照片分析到六款角色方案。
+2. **IP Visual Identity Kit**：从已确认角色制作 14 张 PNG 视觉资产。
+3. **Character GIF Motion**：基于角色母图制作 6–9 帧动图。
 
-## Inputs
+只执行用户当前要求的模块，不擅自扩展到其他模块。该 Skill 聚焦视觉设计与资产制作，不负责内容定位、选题策略或商业变现。
 
-Provide any available combination of:
-- brand name and content positioning;
-- target audience and channel;
-- reference images and what each reference represents;
-- existing logo, mascot, palette, or typography;
-- desired assets and export requirements.
+## 使用方式
 
-The Skill should ask only for missing information that materially changes the result.
+把 `personal-ip-visual-design` 文件夹放入兼容 Agent Skills 的 Skills 目录。用户可直接提出：
 
-## Folder map
+- “根据这几张照片设计六款不露脸个人 IP。”
+- “用这个角色制作完整 IP 视觉全案。”
+- “为这个 IP 做九宫格表情和六款小红书封面。”
+- “让这个角色做一个挥手循环 GIF。”
+- “检查这组素材是否保持角色一致。”
 
-- `SKILL.md`: main workflow and operating rules.
-- `references/character-ip.md`: character design and consistency playbook.
-- `references/brand-system.md`: identity system and social asset playbook.
-- `references/motion-assets.md`: motion and GIF production guidance.
+## 目录结构
 
-## Compatibility
+- `SKILL.md`：完整执行流程、设计规范、交付与验收要求。
+- `references/`：角色一致性、品牌视觉和动效的辅助规范。
 
-Uses the Agent Skills folder convention. Place this folder in a tool's configured Skills directory or reference it from a compatible agent environment. Tool-specific installation paths may differ.
+## 来源与版权说明
+
+本 Skill 根据用户提供的《【1114】不露脸如何设计个人IP｜配套提示词.pdf》所涉及的通用设计方法重新组织、改写并扩展为独立工作流；未逐字复制原文。第三方资料的原始作者与授权状态未知，本仓库不声明拥有原 PDF 的版权。使用者应自行确认对其提供的人物照片、角色图和参考素材具有适当使用权。
+
+## 兼容性
+
+采用 Agent Skills 文件夹约定。Codex、Claude Code 等工具的具体安装路径以各自官方文档及本地配置为准。
